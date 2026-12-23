@@ -7,3 +7,4 @@ Generated/
 *.xcuserstate
 xcuserdata/
 .swiftpm/
+.build/
