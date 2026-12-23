@@ -51,7 +51,8 @@ StarterApp/
 │   ├── AppLaunchState.swift
 │   ├── AppRootView.swift
 │   ├── AppRouter.swift
-│   └── StarterAppApp.swift
+│   ├── StarterAppApp.swift
+│   └── StarterDesignSystem.swift
 ├── Features/
 │   └── DeveloperStudio/
 │       ├── StarterScreenshotStudioView.swift
@@ -67,6 +68,7 @@ StarterApp/
 StarterAppTests/
 StarterAppUITests/
 ci_scripts/ci_post_clone.sh
+docs/mycli-compatibility.md
 scripts/validate-template.sh
 scripts/validate-bootstrap.sh
 template.yml
